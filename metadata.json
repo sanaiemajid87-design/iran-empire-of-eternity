@@ -1,0 +1,6 @@
+{
+  "name": "RAZ-E NAGHSH - رازِ نقش",
+  "description": "A fully 3D cinematic Iranian third-person fantasy adventure game featuring ancient Persian palaces, mirror gardens, combat, puzzles, and the Ancient Light.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
